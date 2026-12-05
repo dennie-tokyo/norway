@@ -9,7 +9,7 @@ class DeviceController extends Controller
 
     public function index(Request $request) {
 
-        $httpUserAgent = $request->header('user_agent');
+        $httpUserAgent = $request->header('User-Agent', '');
         if (preg_match('/(iPhone|Android.*Mobile|Windows.*Phone)/', $httpUserAgent)) {
             return view('smart.main');
 	}

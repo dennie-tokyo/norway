@@ -277,7 +277,7 @@ class Norway implements NorwayInterface {
     
     public function isDevice($key){
                 
-        $httpUserAgent = $key->header('user_agent');
+        $httpUserAgent = $key->header('User-Agent', '');
         if (preg_match('/(iPhone|Android.*Mobile|Windows.*Phone)/', $httpUserAgent)) {
             return true;
 	}
