@@ -24,22 +24,6 @@
 
         <div class="col-sm-7">
 
-            <!-- 1列目 start -->
-            <div class="row" style="background-color: #777777;color: #FFFFFF;">               
-                <div class="col-lg-12" style="padding: 0px;">
-                    <a href="{{url('departure')}}">
-                        <div style="position: absolute;height: 100%;width: 100%;background-color: rgba(0,0,0,0.3);">
-                        </div>
-                        <div style="padding-left: 10px;padding-top: 10px;position: absolute;">
-                            <p><span class="label">TRIP DATE</span> <span class="label" style="color: #FFFFFF;">2015/6/15</span></p>
-                            <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">出発</h4>
-                        </div>
-                        <img class="img-responsive" style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1014649.JPG')}}" alt="">
-                    </a>
-                </div>
-            </div>
-            <!-- 1列目 end -->
-
             <!-- 2列目 start -->
             <div class="row" style="background-color: #777777;color: #FFFFFF;">   
                 <div class="col-lg-6" style="padding: 0px;">

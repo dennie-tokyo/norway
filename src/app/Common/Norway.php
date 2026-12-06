@@ -6,9 +6,6 @@ class Norway implements NorwayInterface {
     public function getAllCategoryInfo(){
         
         $collections = collect();
-
-        $info = $this->getSelectedCategoryInfo("departure");
-        $collections->put("departure", $info);
         
         $info = $this->getSelectedCategoryInfo("oslo");
         $collections->put("oslo", $info);
@@ -50,23 +47,6 @@ class Norway implements NorwayInterface {
         $collection->put("kind", $key);
         
         switch ($key){
-            case "departure":
-                $collection->put("category", "Departure");
-                $collection->put("category_ja", "出発");
-                $collection->put("tripdate", "2015/6/14");
-                $keywords = ["emirates","dobai","Gardermoen"];
-                $collection->put("keywords", $keywords);
-                $collection->put("title", "成田からドバイを経由してオスロへ");
-                $collection->put("backImg", "diary/P1014649.JPG");
-                $collection->put("url", "departure");
-                $collection->put("backUrl", "");
-                $collection->put("nextUrl", "oslo");
-                $collection->put("body", "detail.departure");
-                $collection->put("category_photo_ja", "出発");
-                $collection->put("url_photo", "departure/non/photos?no=1");
-                $collection->put("meta_keywords", "norway,ノルウェー,一人旅");
-                $collection->put("meta_description", "ノルウェー一人旅。出発。");
-                break;
             case "oslo":
                 $collection->put("category", "oslo");
                 $collection->put("category_ja", "オスロ");
@@ -76,7 +56,7 @@ class Norway implements NorwayInterface {
                 $collection->put("title", "ノルウェーの首都オスロ");
                 $collection->put("backImg", "diary/P1014690.jpg");
                 $collection->put("url", "oslo");
-                $collection->put("backUrl", "departure");
+                $collection->put("backUrl", "");
                 $collection->put("nextUrl", "trollstigen");
                 $collection->put("body", "detail.oslo");
                 $collection->put("category_photo_ja", "オスロ");
@@ -226,9 +206,6 @@ class Norway implements NorwayInterface {
         $collection = collect();
         
         switch ($key){
-            case "departure":
-                $collection = $this->departure($collection);
-                break;
             case "oslo":
                 $collection = $this->oslo($collection);
                 break;
@@ -285,7 +262,6 @@ class Norway implements NorwayInterface {
     }
     
     private function all($collection){
-        $this->departure($collection);
         $this->oslo($collection);
         $this->troll($collection);
         $this->geiranger($collection);
@@ -294,10 +270,6 @@ class Norway implements NorwayInterface {
         $this->stavanger($collection);
         $this->lyse($collection);
         $this->other($collection);
-        return $collection;
-    }
-    
-    private function departure($collection){
         return $collection;
     }
     
