@@ -8,14 +8,7 @@ use App\Common\Norway;
 class DiaryController extends Controller
 {
 
-    public function index(Request $request, Norway $norway) {
-
-        $result = $norway->isDevice($request);
-        
-        if($result){
-            return view('diary');
-        }
-        
+    public function index() {
         return view('diary');
     }
     

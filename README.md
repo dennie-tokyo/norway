@@ -46,8 +46,26 @@ Apacheは専用の公開ディレクトリを使用し、既存の `index.php` �
 
 ## 画像について
 
-旅行写真の参照先 `/img/...` に対応する `src/img` は元のリポジトリに含まれていません。
-写真を表示するには、元サイトの画像を同じディレクトリ構成・大文字小文字で `src/img` に配置してください。
+旅行写真は `config/images.php` と `App\Common\Image::url()` で参照先を統一しています。
+
+- 本番（`APP_ENV=production`）：`/trip_img/norway/...`（ルート相対パス）
+- ローカル（`APP_ENV=local`）：`https://dennie.tokyo/trip_img/norway/...`
+
+Composeは `APP_ENV=local` を設定するため、ローカルに旅行写真を置く必要はありません。
+サーバ側の `trip_img/norway` に画像をコピー済みであることと、インターネット接続が必要です。
+必要に応じて `.env` の `IMAGE_BASE_URL` でベースパスを上書きできます。
+テンプレートでは `\App\Common\Image::url('diary/oslo/photo.jpg')` のように、画像ディレクトリからの相対パスを渡します。
+
+本番デプロイ時は `APP_ENV=production` を確認し、Laravelのディレクトリで実行してください。
+
+```sh
+php artisan config:cache
+php artisan view:clear
+```
+
+`IMAGE_BASE_URL` を指定する場合は `/trip_img/norway` にします。
+上記のコマンドで設定キャッシュを再生成し、Bladeのキャッシュを削除します。
+元の `img` はデプロイ後の表示確認が済むまで残してください。
 `src/images` に含まれる画像はローディング表示等のUI素材です。
 Google Fonts、Bootstrap、jQuery等の外部CDN素材にはインターネット接続が必要です。
 

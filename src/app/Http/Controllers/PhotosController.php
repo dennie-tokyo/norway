@@ -32,6 +32,8 @@ class PhotosController extends Controller
         }
         
         return view('photos')
+                    ->with("photosUrl", url('/'.rawurlencode($category).'/add/photos'))
+                    ->with("photoPage", max(1, (int) $no))
                     ->with("photos", $photos)
                     ->with("category", $selectCategoryInfo)
                     ->with("infos", $categoryInfos)

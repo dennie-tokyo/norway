@@ -32,7 +32,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015363.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015363.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -48,7 +48,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015449.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015449.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -57,25 +57,25 @@
 <p>また景色もバスと違い最高です。</p>
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015365.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015365.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015367.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015367.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015396.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015396.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015370.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015370.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015391.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015391.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -85,19 +85,19 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015406.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015406.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015411.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015411.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015445.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015445.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015447.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015447.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -110,7 +110,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015503.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015503.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -120,7 +120,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015450.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015450.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -132,16 +132,16 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015460.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015460.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015472.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015472.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015473.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015473.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -149,10 +149,10 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015465.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015465.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015474.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015474.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -167,57 +167,57 @@
 <p>フロムに到着します。</p>
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015485.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015485.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015506.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015506.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015508.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015508.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015511.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
-</div>
-</div>
-
-
-<div class="row">
-<div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015513.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
-</div>
-<div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015515.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015511.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015516.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015513.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015519.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015515.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+</div>
+</div>
+
+
+<div class="row">
+<div class="col-sm-6">
+<img src="{{\App\Common\Image::url('diary/sogne/P1015516.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+</div>
+<div class="col-sm-6">
+<img src="{{\App\Common\Image::url('diary/sogne/P1015519.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015520.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015520.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015524.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015524.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015526.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015526.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015510.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015510.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -230,7 +230,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015540.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015540.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -241,7 +241,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015547.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015547.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -257,83 +257,83 @@
     
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015549.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015549.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015551.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015551.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015555.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015555.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015556.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015556.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015558.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015558.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015565.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015565.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015567.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015567.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015568.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015568.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015578.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015578.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015585.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015585.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015587.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015587.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015593.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015593.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015596.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015596.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015613.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015613.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015633.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015633.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015653.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015653.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015672.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015672.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015699.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015699.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -348,7 +348,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015710.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015710.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
     
@@ -357,10 +357,10 @@
 <p>途中の細くクネクネしたこう配のきつい坂を下ります。</p>
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015714.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015714.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015715.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015715.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -378,19 +378,19 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015723.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015723.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015724.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015724.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
     
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015726.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015726.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015727.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015727.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -398,28 +398,28 @@
 <p>山頂はこんな感じ。</p>
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015739.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015739.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015752.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015752.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015737.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015737.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015753.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015753.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015756.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015756.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015755.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015755.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -428,17 +428,17 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015758.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015758.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015760.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015760.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015761.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015761.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -447,16 +447,16 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015738.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015738.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015742.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015742.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015745.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015745.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -466,16 +466,16 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015768.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015768.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015769.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015769.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015771.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015771.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -484,55 +484,55 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015774.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015774.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015778.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015778.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015783.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015783.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015789.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015789.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015802.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
-</div>
-</div>
-
-<div class="row">
-<div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015801.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
-</div>
-</div>
-
-<div class="row">
-<div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015803.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
-</div>
-<div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015805.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
-</div>
-</div>
-
-<div class="row">
-<div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015806.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
-</div>
-<div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015807.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015802.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015808.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015801.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+</div>
+</div>
+
+<div class="row">
+<div class="col-sm-6">
+<img src="{{\App\Common\Image::url('diary/sogne/P1015803.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+</div>
+<div class="col-sm-6">
+<img src="{{\App\Common\Image::url('diary/sogne/P1015805.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+</div>
+</div>
+
+<div class="row">
+<div class="col-sm-6">
+<img src="{{\App\Common\Image::url('diary/sogne/P1015806.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+</div>
+<div class="col-sm-6">
+<img src="{{\App\Common\Image::url('diary/sogne/P1015807.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+</div>
+</div>
+
+<div class="row">
+<div class="col-sm-12">
+<img src="{{\App\Common\Image::url('diary/sogne/P1015808.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -541,46 +541,46 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015784.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015784.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015787.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015787.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015792.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015792.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015793.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015793.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015794.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015794.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015795.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015795.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">    
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015798.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015798.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/sogne/P1015799.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015799.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/sogne/P1015800.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/sogne/P1015800.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 

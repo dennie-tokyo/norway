@@ -57,7 +57,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["emirates","dobai","Gardermoen"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "成田からドバイを経由してオスロへ");
-                $collection->put("backImg", "/img/diary/P1014649.JPG");
+                $collection->put("backImg", "diary/P1014649.JPG");
                 $collection->put("url", "departure");
                 $collection->put("backUrl", "");
                 $collection->put("nextUrl", "oslo");
@@ -74,7 +74,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["カールヨハンソン","エアロプレスコーヒー","フグレン本店"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "ノルウェーの首都オスロ");
-                $collection->put("backImg", "/img/diary/P1014690.jpg");
+                $collection->put("backImg", "diary/P1014690.jpg");
                 $collection->put("url", "oslo");
                 $collection->put("backUrl", "departure");
                 $collection->put("nextUrl", "trollstigen");
@@ -91,7 +91,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["Andalsnes","Trollstigen","Eidsdal"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "オスロからエイダスダルの奮闘記");
-                $collection->put("backImg", "/img/diary/P1014911.jpg");
+                $collection->put("backImg", "diary/P1014911.jpg");
                 $collection->put("url", "trollstigen");
                 $collection->put("backUrl", "oslo");
                 $collection->put("nextUrl", "geirangerfjord");
@@ -108,7 +108,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["Flydalsjuvet","Geiranger fjord","Hellesylt"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "ガイランゲルフィヨルドは寒いけど綺麗");
-                $collection->put("backImg", "/img/diary/P1015042.jpg");
+                $collection->put("backImg", "diary/P1015042.jpg");
                 $collection->put("url", "geirangerfjord");
                 $collection->put("backUrl", "trollstigen");
                 $collection->put("nextUrl", "briksdalsbreen");
@@ -125,7 +125,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["Stryn","Glacier","Olden"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "氷河まではゆっくり歩いていこう");
-                $collection->put("backImg", "/img/diary/P1015239.JPG");
+                $collection->put("backImg", "diary/P1015239.JPG");
                 $collection->put("url", "briksdalsbreen");
                 $collection->put("backUrl", "geirangerfjord");
                 $collection->put("nextUrl", "sognefjord");
@@ -142,7 +142,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["Bergen","Sogne fjord","Bryggen"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "世界最大級のフィヨルド");
-                $collection->put("backImg", "/img/diary/P1015514.JPG");
+                $collection->put("backImg", "diary/P1015514.JPG");
                 $collection->put("url", "sognefjord");
                 $collection->put("backUrl", "briksdalsbreen");
                 $collection->put("nextUrl", "stavanger");
@@ -159,7 +159,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["Bergen","旧市街","ノルウェージャンフォレストキャット"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "ベルゲンからスタバンゲルへ");
-                $collection->put("backImg", "/img/diary/P1015971.jpg");
+                $collection->put("backImg", "diary/P1015971.jpg");
                 $collection->put("url", "stavanger");
                 $collection->put("backUrl", "sognefjord");
                 $collection->put("nextUrl", "lysefjord");
@@ -176,7 +176,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["Preikestolen","Stavanger","白夜"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "プレーケストンはゆっくり歩いて行くべき");
-                $collection->put("backImg", "/img/diary/P1016085.JPG");
+                $collection->put("backImg", "diary/P1016085.JPG");
                 $collection->put("url", "lysefjord");
                 $collection->put("backUrl", "stavanger");
                 $collection->put("nextUrl", "againoslo");
@@ -193,7 +193,7 @@ class Norway implements NorwayInterface {
                 $keywords = ["Akershus","oslo coffee","オペラハウス"];
                 $collection->put("keywords", $keywords);
                 $collection->put("title", "オスロを歩きつくす");
-                $collection->put("backImg", "/img/diary/P1016407.JPG");
+                $collection->put("backImg", "diary/P1016407.JPG");
                 $collection->put("url", "againoslo");
                 $collection->put("backUrl", "lysefjord");
                 $collection->put("nextUrl", "");

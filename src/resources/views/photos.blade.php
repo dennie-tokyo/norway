@@ -25,7 +25,7 @@
         </div>
 
         <div class="col-sm-7" style="background-color: #FFFFFF;">
-            <div id="main_photo">        
+            <div id="main_photo" data-photos-url="{{ $photosUrl }}" data-page="{{ $photoPage }}" data-loading-url="{{ url('/images/loading.gif') }}">
                 @include('photos_main')
             </div>
         </div>

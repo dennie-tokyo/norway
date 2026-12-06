@@ -13,7 +13,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016256.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016256.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -28,7 +28,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016250.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016250.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -39,7 +39,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016257.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016257.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -52,7 +52,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016253.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016253.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -63,7 +63,7 @@
 
 <div class="row">
 <div class="col-sm-12">    
-<img src="{{url('/img/diary/osloagain/P1016254.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016254.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -76,7 +76,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016290.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016290.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -87,10 +87,10 @@
     
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016261.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016261.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016260.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016260.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -100,10 +100,10 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016259.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016259.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016258.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016258.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -113,7 +113,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016262.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016262.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -132,7 +132,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016263.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016263.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -155,7 +155,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016272.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016272.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -163,7 +163,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016271.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016271.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -175,7 +175,7 @@
 
 <div class="row">
 <div class="col-sm-12">    
-<img src="{{url('/img/diary/osloagain/P1016282.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016282.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -184,7 +184,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016285.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016285.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -197,7 +197,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016292.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016292.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -208,7 +208,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016291.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016291.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -218,19 +218,19 @@
 
 <div class="row">
 <div class="col-sm-6">    
-<img src="{{url('/img/diary/osloagain/P1016294.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016294.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016296.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016296.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016297.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016297.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016298.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016298.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -242,7 +242,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016304.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016304.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -254,7 +254,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016309.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016309.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -263,7 +263,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016311.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016311.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -275,56 +275,56 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016357.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016357.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016324.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016324.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016332.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016332.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016334.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016334.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016338.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016338.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016352.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016352.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
     
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016355.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016355.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016356.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016356.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016316.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016316.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016318.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016318.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016322.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016322.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -335,10 +335,10 @@
     
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016372.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016372.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016374.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016374.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -347,7 +347,7 @@
 
 <div class="row">
 <div class="col-sm-12">    
-<img src="{{url('/img/diary/osloagain/P1016380.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016380.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -367,7 +367,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016393.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016393.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -377,10 +377,10 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016394.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016394.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016395.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016395.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -391,10 +391,10 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016397.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016397.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016396.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016396.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -404,7 +404,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016398.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016398.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -413,16 +413,16 @@
 
 <div class="row">
 <div class="col-sm-6">    
-<img src="{{url('/img/diary/osloagain/P1016400.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016400.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/osloagain/P1016402.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016402.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016405.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016405.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -431,7 +431,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016407.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016407.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -440,7 +440,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016414.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016414.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -451,7 +451,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016418.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016418.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -461,7 +461,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016305.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016305.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -470,7 +470,7 @@
 
 <div class="row">
 <div class="col-sm-12">    
-<img src="{{url('/img/diary/osloagain/P1016419.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016419.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -491,7 +491,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/osloagain/P1016420.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/osloagain/P1016420.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 

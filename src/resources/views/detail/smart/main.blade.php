@@ -3,9 +3,9 @@
 @section('content')
 
 @if($flg)
-<div class="cd-fixed-bg cd-bg-1" style="background-image: url({{url($data->get("backImg"))}});position: relative;background-attachment: fixed;">
+<div class="cd-fixed-bg cd-bg-1" style="background-image: url({{\App\Common\Image::url($data->get("backImg"))}});position: relative;background-attachment: fixed;">
 @else
-<div class="cd-fixed-bg cd-bg-1" style="background-image: url({{url($data->get("backImg"))}});position: relative;">
+<div class="cd-fixed-bg cd-bg-1" style="background-image: url({{\App\Common\Image::url($data->get("backImg"))}});position: relative;">
 @endif
     
     <div style="position: absolute;height: 100%;width: 100%;background-color: rgba(0,0,0,0.3);">

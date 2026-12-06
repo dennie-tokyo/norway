@@ -24,7 +24,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015204.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015204.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -35,10 +35,10 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015315.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015315.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015314.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015314.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -55,28 +55,28 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015213.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015213.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015215.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015215.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015230.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015230.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015222.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015222.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015226.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015226.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015219.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015219.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -85,16 +85,16 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015232.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015232.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015239.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015239.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015246.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015246.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -103,7 +103,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015278.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015278.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -111,16 +111,16 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015253.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015253.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015276.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015276.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015277.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015277.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -128,16 +128,16 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015264.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015264.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015262.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015262.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015273.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015273.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -146,16 +146,16 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015304.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015304.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/briksdalsbreen/P1015310.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015310.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015313.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015313.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -163,7 +163,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015316.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015316.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -179,7 +179,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015321.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015321.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -207,7 +207,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/briksdalsbreen/P1015323.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/briksdalsbreen/P1015323.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 

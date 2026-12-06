@@ -23,7 +23,7 @@
 </br>
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1014932.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1014932.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -36,7 +36,7 @@
 
 <div class="row">
 <div class="col-sm-6">    
-<img src="{{url('/img/diary/geiranger/P1014940.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1014940.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -53,16 +53,16 @@
 <p>フィヨルド観光センターが近くにあったのですが10時からとのことなので、とりあえず周辺を散歩しました。</p>
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1014959.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1014959.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1014984.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1014984.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">    
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1014986.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1014986.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -82,7 +82,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015067.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015067.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -94,7 +94,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015022.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015022.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -113,7 +113,7 @@
 
 <div class="row">
 <div class="col-sm-12">    
-<img src="{{url('/img/diary/geiranger/P1015032.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015032.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -125,7 +125,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015054.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015054.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -144,7 +144,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015069.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015069.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -153,26 +153,26 @@
 <p>フェリーの船内。</p>    
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015073.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015073.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015074.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015074.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
     
 <p>船上はこんな感じ。</p>    
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015114.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015114.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015115.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015115.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015123.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015123.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
@@ -180,19 +180,19 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015124.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015124.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015134.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015134.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015136.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015136.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015139.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015139.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -204,7 +204,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015148.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015148.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -217,7 +217,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015151.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015151.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -227,7 +227,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015156.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015156.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -236,7 +236,7 @@
     
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015155.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015155.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -251,16 +251,16 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015173.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015173.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015185.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015185.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015187.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015187.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -277,10 +277,10 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015201.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015201.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015202.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015202.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -290,16 +290,16 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015206.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015206.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/geiranger/P1015198.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015198.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/geiranger/P1015199.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/geiranger/P1015199.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>

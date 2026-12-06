@@ -10,8 +10,8 @@
                 @endif
 
                     <div class="col-xs-3" style="padding: 0px;padding-right: 1px;">
-                        <a class="example-image-link" href="{{url('img/photos/'.$photo)}}" data-lightbox="example-1">
-                            <img class="example-image img-responsive lazy" src="{{url('img/photos/square/'.$photo)}}" style="border-style: none;background-color: rgba(0,0,0,0.0);" alt="image-1" />
+                        <a class="example-image-link" href="{{\App\Common\Image::url('photos/'.$photo)}}" data-lightbox="example-1">
+                            <img loading="lazy" decoding="async" class="example-image img-responsive" src="{{\App\Common\Image::url('photos/square/'.$photo)}}" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-style: none;background-color: rgba(0,0,0,0.0);" alt="image-1" />
                         </a>
                     </div>
                 
@@ -25,8 +25,8 @@
                 @endif
                 
                     <div class="col-xs-4" style="padding: 0px;padding-right: 1px;">
-                        <a class="example-image-link" href="{{url('img/photos/'.$photo)}}" data-lightbox="example-1">
-                            <img class="example-image img-responsive lazy" src="{{url('img/photos/square/'.$photo)}}" style="padding: 0px; border-style: none;background-color: rgba(0,0,0,0.0);" alt="image-1" />
+                        <a class="example-image-link" href="{{\App\Common\Image::url('photos/'.$photo)}}" data-lightbox="example-1">
+                            <img loading="lazy" decoding="async" class="example-image img-responsive" src="{{\App\Common\Image::url('photos/square/'.$photo)}}" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; padding: 0px; border-style: none;background-color: rgba(0,0,0,0.0);" alt="image-1" />
                         </a>
                     </div>
 

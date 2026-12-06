@@ -34,7 +34,7 @@
                             <p><span class="label">TRIP DATE</span> <span class="label" style="color: #FFFFFF;">2015/6/15</span></p>
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">出発</h4>
                         </div>
-                        <img class="img-responsive" style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1014649.JPG')}}" alt="">
+                        <img class="img-responsive" style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1014649.JPG')}}" alt="">
                     </a>
                 </div>
             </div>
@@ -50,7 +50,7 @@
                             <p><span class="label">TRIP DATE</span> <span class="label" style="color: #FFFFFF">2015/6/16</span></p>
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">オスロ</h4>
                         </div>
-                        <img class="img-responsive" style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1014690.jpg')}}" alt="">
+                        <img class="img-responsive" style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1014690.jpg')}}" alt="">
                     </a>
                 </div>
                 <div class="col-md-6" style="padding: 0px;">
@@ -61,7 +61,7 @@
                             <p><span class="label">TRIP DATE</span> <span class="label">2015/6/17</span></p>
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">ゴールデンルート</h4>
                         </div>
-                        <img class="img-responsive" style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1014911.jpg')}}" alt="">
+                        <img class="img-responsive" style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1014911.jpg')}}" alt="">
                     </a>
                 </div>
             </div>
@@ -76,7 +76,7 @@
                             <p><span class="label">TRIP DATE</span> <span class="label" style="color: #FFFFFF;">2015/6/18</span></p>
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">ガイランゲルフィヨルド</h4>
                         </div>
-                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1015042.jpg')}}" alt="">
+                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1015042.jpg')}}" alt="">
                     </a>
                 </div>
             </div>
@@ -90,7 +90,7 @@
                             <p><span class="label">TRIP DATE</span> <span class="label" style="color: #FFFFFF;">2015/6/19</span></p>
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">ブリクスダール氷河</h4>
                         </div>
-                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1015254.jpg')}}" alt="">
+                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1015254.jpg')}}" alt="">
                     </a>
                 </div>
                 <div class="col-md-6" style="padding: 0px;">
@@ -101,7 +101,7 @@
                             <p><span class="label">TRIP DATE</span> <span class="label">2015/6/20</span></p>
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">ソグネフィヨルド</4>
                         </div>
-                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1015514.JPG')}}" alt="">
+                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1015514.JPG')}}" alt="">
                     </a>
                 </div>
             </div>
@@ -115,7 +115,7 @@
                             <p><span class="label">TRIP DATE</span> <span class="label" style="color: #FFFFFF;">2015/6/21</span></p>
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">スタバンゲル</4>
                         </div>    
-                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1015971.jpg')}}" alt="">
+                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1015971.jpg')}}" alt="">
                     </a>
                 </div>                
             </div>
@@ -131,7 +131,7 @@
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">リーセフィヨルド</4>
                         </div>
 
-                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1016180.JPG')}}" alt="">
+                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1016180.JPG')}}" alt="">
                     </a>
                 </div>
                 <div class="col-md-6" style="padding: 0px;">
@@ -142,7 +142,7 @@
                             <p><span class="label">TRIP DATE</span> <span class="label" style="color: #FFFFFF;">2015/6/23</span></p>
                             <h4 style="color: #FFFFFF;margin-left: 7px;font-weight: bold;">再びオスロ</4>
                         </div>
-                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{url('img/diary/P1016407.JPG')}}" alt="">
+                        <img class="img-responsive" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" src="{{\App\Common\Image::url('diary/P1016407.JPG')}}" alt="">
                     </a>
                 </div>
             </div>

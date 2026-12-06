@@ -47,7 +47,7 @@
         
         <script>
             $.backstretch([
-              "img/bergen.jpg"
+              "{{\App\Common\Image::url('bergen.jpg')}}"
               ], {
                 fade: 750,
                 duration: 4000

@@ -45,7 +45,7 @@
         <script src="{{url('/js/lity.min.js')}}" type="text/javascript"></script>
         <script>
             $.backstretch([
-              "{{url('/img/P1016381.JPG')}}"
+              "{{\App\Common\Image::url('P1016381.JPG')}}"
               ], {
                 fade: 750,
                 duration: 4000

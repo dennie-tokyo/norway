@@ -40,18 +40,11 @@
         <script type="text/javascript" src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
         <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
         <script src="{{url('/js/lity.min.js')}}" type="text/javascript"></script>
-        <script src="{{url('/js/jquery.lazyload.js')}}"></script>
         <script src="{{url('/js/lightbox.js')}}"></script>
-        <script src="{{url('/js/jquery.bottom.js')}}"></script>
-        <script src="{{url('/js/dennie.js')}}"></script>
+        <script src="{{ url('/js/dennie.js') }}?v={{ md5_file(base_path('js/dennie.js')) }}"></script>
         
         <script>
             $("#photos").fadeIn(2000);
-        </script>
-        <script>
-            $(function() {
-                $("img.lazy").lazyload();
-            });
         </script>
         
     </body>

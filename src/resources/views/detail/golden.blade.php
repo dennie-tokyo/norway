@@ -22,7 +22,7 @@
 <p>初めてのドミトリーに慣れないせいか、朝6時くらいに起床しチェックアウトを済ませ近くの公園(<a target="_blank" href="https://www.google.co.jp/maps/place/Gr%C3%BCnerl%C3%B8kka+Minigolfpark/@59.9177682,10.7557761,17z/data=!4m12!1m6!3m5!1s0x46416e6729d35215:0xcdabea8480ec8155!2sAnker+Hostel!8m2!3d59.917053!4d10.757718!3m4!1s0x0:0x456a2c42f623cb3b!8m2!3d59.9184769!4d10.7588392">Grünerløkka Minigolfpark</a>)で昨日買ったパンを食べながら散歩。</p>
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014762.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014762.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -53,7 +53,7 @@
 <p>電車がやってきました！！</p>
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014781.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014781.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -77,7 +77,7 @@
 <p>ラウマ鉄道は待っててくれました！！</p>
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014813.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014813.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -86,7 +86,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014849.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014849.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -95,7 +95,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014883.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014883.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -137,7 +137,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014904.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014904.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -150,7 +150,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014898.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014898.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -161,7 +161,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014912.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014912.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -195,10 +195,10 @@
 
 <div class="row">
 <div class="col-sm-6">
-<img src="{{url('/img/diary/troll/P1014918.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014918.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 <div class="col-sm-6">
-<img src="{{url('/img/diary/troll/P1014920.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014920.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -213,7 +213,7 @@
 <p>エイダスダルは何もない。。。</p>
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014926.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014926.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -225,7 +225,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014923.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014923.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -236,7 +236,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014928.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014928.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
@@ -245,7 +245,7 @@
 
 <div class="row">
 <div class="col-sm-12">
-<img src="{{url('/img/diary/troll/P1014927.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
+<img src="{{\App\Common\Image::url('diary/troll/P1014927.jpg')}}" class="img-responsive img-rounded text-center" data-lity style="border-style: none;background-color: rgba(0,0,0,0.0);" /></br>
 </div>
 </div>
 </br>
