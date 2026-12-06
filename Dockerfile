@@ -1,4 +1,5 @@
-FROM php:8.3.37-apache
+ARG PHP_VERSION=8.3.37
+FROM php:${PHP_VERSION}-apache
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libonig-dev libzip-dev unzip git curl \
     && docker-php-ext-install mbstring zip bcmath opcache \
