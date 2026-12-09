@@ -218,18 +218,96 @@ mv "$backup_dir" ../public_html/norway
 - ローカルのリリース作業ディレクトリ `norway-release-work`
 - サーバのリリース作業ディレクトリ `dennie.tokyo/norway_deploy`
 
-## 6. その他
+## 6. 画像について
+サーバ上の `trip_img/norway/` にある写真は、消失に備え、ディレクトリ全体を1つのZIPファイルにまとめて、ローカルPCの以下の場所にバックアップとして保管します。
+なお、写真の追加・更新・削除を予定していません。
 
-### 6.1. 画像について
+```text
+/Volumes/HDPH-UT/02_local/01_self_work/03_dennie_labo/03_dennie_trip/10_norway/99_写真バックアップ/
+```
+
+### 6.1. 写真のバックアップ
+
+#### 6.1.1. 画像の圧縮
+SSHでサーバにログインし、ホームディレクトリから以下を実行します。
+写真はすでに圧縮されているため、`-0`（無圧縮）と `-r`（サブディレクトリを含める）を指定します。
+
+```sh
+cd dennie.tokyo/public_html/trip_img &&
+archive="../norway_$(date +%Y%m%d).zip" &&
+test ! -e "$archive" &&
+zip -0 -r "$archive" norway/ &&
+unzip -tq "$archive" &&
+ls -lh "$archive"
+```
+
+`unzip -tq` の実行後に、以下のようなメッセージが表示されることを確認します。これは、ZIPファイルの整合性チェックでエラーが検出されなかったことを示します。
+
+```text
+No errors detected in compressed data of ../norway_20261209.zip.
+```
+
+ファイル名はサーバの日付を使った `norway_YYYYMMDD.zip` 形式です。例えば、2026年12月9日なら `norway_20261209.zip` です。同名のZIPファイルがある場合は作成を中止します。
+
+#### 6.1.2. 画像のダウンロードと確認
+FTPのルート（`dennie.tokyo/public_html/`）からZIPファイルをバイナリモードでダウンロードし、第6節冒頭の `99_写真バックアップ/` に保存します。
+
+ターミナルでそのディレクトリに移動し、ZIPファイルの破損がないか確認します。
+以降の例では `norway_20261209.zip` を実際のファイル名に置き換えてください。
+
+```sh
+cd /Volumes/HDPH-UT/02_local/01_self_work/03_dennie_labo/03_dennie_trip/10_norway/99_写真バックアップ
+unzip -tq norway_20261209.zip
+```
+
+以下のようなメッセージが表示され、ダウンロードしたZIPファイルの整合性チェックでエラーが検出されなかったことを確認します。
+
+```text
+No errors detected in compressed data of norway_20261209.zip.
+```
+
+#### 6.1.3. zipファイルの削除
+エラーがないことを確認したら、サーバ上のZIPファイルを削除します。
+
+### 6.2. バックアップからの復元
+サーバ上の写真が失われた場合に、以下の手順で復元します。
+
+#### 6.2.1. 画像圧縮ファイルのアップロード
+復元するZIPファイルをFTPのバイナリモードでサーバの以下のディレクトリにアップロードします。
+
+```text
+dennie.tokyo/public_html/
+```
+
+#### 6.2.2. 画像圧縮ファイルの展開
+SSHでサーバにログインし、以下を実行します。ZIP内の最上位に `norway/` があるため、展開先には親ディレクトリの `trip_img/` を指定します。
+
+```sh
+cd dennie.tokyo/public_html &&
+archive="norway_20261209.zip" &&
+unzip -tq "$archive" &&
+mkdir -p trip_img &&
+unzip -n "$archive" -d trip_img/
+```
+
+`-n` は既存の同名ファイルを残し、不足分だけを復元します。同名のファイルが破損している場合は、そのファイルを退避してから展開してください。
+
+#### 6.2.3. 表示確認と後片付け
+写真一覧と日記詳細で画像が表示されることを確認します。
+確認後、ZIPファイル `dennie.tokyo/public_html/norway_20261209.zip` を削除します。
+
+## 7. その他
+
+### 7.1. 画像について
 画像の取得先が環境により異なります。<br>
 APP_ENVの値によって切り替わります。
 
 | 環境 | APP_ENV | 画像取得先 |
-| --- | --- | --- | 
+| --- | --- | --- |
 | 本番 | `production` | `/trip_img/norway/...` |
 | ローカル | `local` | `https://dennie.tokyo/trip_img/norway/...` |
 
-### 6.2. docker操作
+### 7.2. docker操作
 
 ```sh
 # 起動・停止（データは保持）
@@ -243,6 +321,6 @@ docker compose exec web php artisan test
 docker compose exec web php artisan route:list
 ```
 
-### 6.3. 8080ポートが使用されている場合の起動方法
+### 7.3. 8080ポートが使用されている場合の起動方法
 8080が使用中の場合は `NORWAY_PORT=8081 docker compose up -d` で変更できます。
 次回以降も同じ環境変数を指定してください。
