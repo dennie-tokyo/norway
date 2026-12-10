@@ -115,6 +115,7 @@ docker run --rm \
 ```
 
 #### 5.1.4. リリース資材の圧縮
+本番用の `.env` と `vendor` を含めて、ローカルPCでリリース資材を圧縮します。
 
 ```sh
 COPYFILE_DISABLE=1 tar --no-xattrs \
